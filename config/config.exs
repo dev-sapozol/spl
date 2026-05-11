@@ -20,9 +20,8 @@ config :spl, Spl.Mailer,
   adapter: Swoosh.Adapters.Local
 
 # Logger
-config :logger, :default_formatter,
-  format: "$time $metadata[$level] $message\n",
-  metadata: [:request_id]
+config :logger,
+    backends: [:console, Spl.Logger.BetterStack]
 
 # JSON
 config :phoenix, :json_library, Jason
