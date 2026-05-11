@@ -6,6 +6,13 @@ if config_env() == :dev do
   |> Enum.each(fn {k, v} -> System.put_env(k, v) end)
 end
 
+config :logger,
+  backends: [:console, Spl.Logger.BetterStack]
+
+config :spl, Spl.Logger.BetterStack,
+  source_token: System.get_env("BETTERSTACK_SOURCE_TOKEN") || raise("BETTERSTACK_SOURCE_TOKEN missing"),
+  level: :info
+
 # =========================
 # ENV VARS
 # =========================
