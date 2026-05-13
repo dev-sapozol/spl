@@ -84,7 +84,7 @@ defmodule Spl.Account.User do
 
   defp validate_email_domain(changeset) do
     validate_change(changeset, :email, fn :email, value ->
-      if String.ends_with?(value, "@esanpol.xyz") do
+      if String.ends_with?(value, "@esanpol.lat") do
         []
       else
         [email: :invalid]
