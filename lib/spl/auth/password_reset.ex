@@ -10,7 +10,7 @@ defmodule Spl.Auth.PasswordReset do
   defp verified_key(email), do: "pwd_reset:verified:#{email}"
 
   def request_reset(email) do
-    if not String.ends_with?(email, "@esanpol.xyz") do
+    if not String.ends_with?(email, "@esanpol.lat") do
       :ok
     else
       case Account.get_user_by_email(email) do

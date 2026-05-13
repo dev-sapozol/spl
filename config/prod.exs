@@ -14,6 +14,6 @@ config :logger, level: :debug
 
 config :spl, SplWeb.Endpoint,
   check_origin: [
-    "https://www.esanpol.xyz",
-    "https://esanpol.xyz"
+    "https://www.esanpol.lat",
+    "https://esanpol.lat"
   ]

@@ -120,7 +120,7 @@ defmodule Spl.SignatureV4SES do
     request(
       "SendEmail",
       %{
-        "Source" => "no-reply@esanpol.xyz",
+        "Source" => "no-reply@esanpol.lat",
         "Destination.ToAddresses.member.1" => to,
         "Message.Subject.Data" => subject,
         "Message.Subject.Charset" => "UTF-8",
